@@ -159,22 +159,24 @@ class student
         System.out.println("status calculation:");
         if((m1>40)&&(m2>40)&&(m3>40))
         {
-            System.out.println("he is pass!");
+        System.out.println("he is pass!");
         }
         else
-            System.out.println("he is fail!");
+        {
+        System.out.println("he is fail!");
+        }
         System.out.println("Grade calculation!");
         
         if(avg>90&&avg<=100)
-            System.out.println("o grade");
+        System.out.println("o grade");
         if(avg>70&&avg<=90)
-            System.out.println("A grade");
+        System.out.println("A grade");
         if(avg>50&&avg<=70)
-            System.out.println("B grade");
+        System.out.println("B grade");
         if(avg>=40&&avg<=50)
-            System.out.println("C grade");
+        System.out.println("C grade");
         else if(avg<40)
-            System.out.println("RE APPEAR!");
+        System.out.println("RE APPEAR!");
         
     }
     public void display()
